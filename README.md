@@ -28,6 +28,17 @@
 
 **보정:** 형광등 속 수은이 내는 선(436nm, 546nm)을 눈금자로 써서 픽셀을 nm로 바꾼다.
 
+### 프로그램 실행
+
+```bash
+cd software
+pip install -r requirements.txt
+python spectrometer.py          # 웹캠
+python spectrometer.py --demo   # 카메라 없이 연습
+```
+
+자세한 사용법은 [software/README.md](software/README.md)에 있다.
+
 ## 폴더 구조
 
 ```
@@ -38,7 +49,12 @@ cad/
   *.step                  Fusion 360에서 열어 고치는 파일
 docs/
   preview.png             미리보기
-software/                 웹캠 분광기 프로그램 (추가 예정)
+  demo_spectrum.png       프로그램 데모 화면에서 저장한 그래프
+software/
+  spectrometer.py         웹캠 분광기 프로그램 (Python + OpenCV)
+  test_spectrometer.py    카메라 없이 하는 검사
+  requirements.txt        필요한 라이브러리
+  README.md               사용법
 ```
 
 ### 설계 파일 다시 만들기
