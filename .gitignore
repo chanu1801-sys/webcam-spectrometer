@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .venv/
 calibration_backup/
+results/
+results_demo/
+calibration*.json
+intensity_match*.json
+calibration_backup_demo/

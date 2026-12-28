@@ -39,6 +39,24 @@ python spectrometer.py --demo   # 카메라 없이 연습
 
 자세한 사용법은 [software/README.md](software/README.md)에 있다.
 
+### 웹캠 + 센서 프로그램 (새 버전)
+
+웹캠으로 **어떤 색인지**, AS7265x 센서로 **얼마나 센지**를 함께 보는 프로그램이다. 창과 버튼으로 쓴다.
+
+```bash
+cd software_dual
+pip install -r requirements.txt
+python main.py                  # 웹캠과 센서가 없어도 연습 모드로 켜진다
+```
+
+자세한 사용법은 [software_dual/README.md](software_dual/README.md)에 있다.
+
+## 지금까지 한 것
+
+| 날짜 | 한 일 |
+|---|---|
+| 2026-12-28 | [웹캠 첫 시험](docs/2026-12-28_webcam_test/README.md): 색 줄을 찍어서 프로그램이 진짜 웹캠으로 돌아가는지 확인 |
+
 ## 폴더 구조
 
 ```
@@ -50,11 +68,15 @@ cad/
 docs/
   preview.png             미리보기
   demo_spectrum.png       프로그램 데모 화면에서 저장한 그래프
+  2026-12-28_webcam_test/ 웹캠 첫 시험 결과
 software/
   spectrometer.py         웹캠 분광기 프로그램 (Python + OpenCV)
   test_spectrometer.py    카메라 없이 하는 검사
   requirements.txt        필요한 라이브러리
   README.md               사용법
+software_dual/
+  main.py                 웹캠 + 센서 프로그램 (여기를 실행)
+  as7265x_reader/         아두이노에 넣는 센서 코드
 ```
 
 ### 설계 파일 다시 만들기
